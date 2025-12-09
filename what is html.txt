@@ -1,0 +1,47 @@
+WHAT IS HTML?
+
+Hyper text markup language is the standard language used to create webpages.
+html is not a programming language
+it is a markup language made of tags to define elements like headings, paragraphs, images, links, tables, and more.
+
+>>HTML creates the structure ,while css add design and javascript add interactivity.
+
+
+STRUCTURE OF HTML DOCUMENT::
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>page title</title>
+</head>
+<body>
+    <h1>hello world</h1>
+    <p>This is paragraph</p>
+</body>
+</html>
+
+
+Explanation of Structure
+1. <!DOCTYPE html>
+Tells the browser this is an HTML5 document.
+
+2. <html>
+The root element that contains the entire webpage.
+
+3. <head>
+Contains information about the webpage:
+.Title
+.CSS links
+.Metadata
+.Scripts (optional)
+
+4. <title>
+Name shown on the browser tab.
+
+5. <body>
+.Contains the visible content of the page:
+.Headings
+.Paragraphs
+.Buttons
+.Images
+.Tables
